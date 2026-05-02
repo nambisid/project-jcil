@@ -1,0 +1,21 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs / temp
+*.log
+npm-debug.log*
+.cache/
+
+# Netlify CLI local state
+.netlify/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
