@@ -15,6 +15,9 @@ npm-debug.log*
 # Netlify CLI local state
 .netlify/
 
+# Claude Code session state
+.claude/
+
 # Environment / secrets
 .env
 .env.local
